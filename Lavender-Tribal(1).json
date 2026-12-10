@@ -1,0 +1,324 @@
+{
+  "name": "Lavender Tribal",
+  "description": "Theme mobile violet lavande avec fond image personnalisé.",
+  "authors": [
+    {
+      "name": "Maxence"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#21172D"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#291D38"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#342444"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#1A1224"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#49345F"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#2A1D39"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#291D38"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#21172D"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#291D38"
+    ],
+    "CHAT_BACKGROUND": [
+      "#21172D"
+    ],
+    "KEYBOARD": [
+      "#291D38"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#21172D"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#291D38"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#342444"
+    ],
+    "BG_BASE_QUATERNARY": [
+      "#49345F"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#342444"
+    ],
+    "BG_SURFACE_OVERLAY": [
+      "#2A1D39"
+    ],
+    "BG_SURFACE_OVERLAY_TMP": [
+      "#2A1D39"
+    ],
+    "BG_BACKDROP": [
+      "#100A18CC"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#291D38"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#342444"
+    ],
+    "MODAL_BACKGROUND": [
+      "#291D38"
+    ],
+    "MODAL_FOOTER_BACKGROUND": [
+      "#291D38"
+    ],
+    "POPOVER_BACKGROUND": [
+      "#291D38"
+    ],
+    "TOOLTIP_BACKGROUND": [
+      "#49345F"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#C9A8F51A"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#C9A8F533"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#C9A8F54D"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#C9A8F533"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#C9A8F51A"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#B88AE033"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#B88AE04D"
+    ],
+    "MENTION_BACKGROUND": [
+      "#B88AE033"
+    ],
+    "MENTION_FOREGROUND": [
+      "#E2C9FF"
+    ],
+    "TEXT_NORMAL": [
+      "#F1E8FA"
+    ],
+    "TEXT_PRIMARY": [
+      "#F1E8FA"
+    ],
+    "TEXT_DEFAULT": [
+      "#F1E8FA"
+    ],
+    "TEXT_SECONDARY": [
+      "#D0BFE3"
+    ],
+    "TEXT_TERTIARY": [
+      "#A58DBD"
+    ],
+    "TEXT_MUTED": [
+      "#A58DBD"
+    ],
+    "HEADER_PRIMARY": [
+      "#FFF9FF"
+    ],
+    "HEADER_SECONDARY": [
+      "#DCCBEF"
+    ],
+    "TEXT_LINK": [
+      "#D7B5FF"
+    ],
+    "TEXT_LINK_LOW_SATURATION": [
+      "#C9A8F5"
+    ],
+    "TEXT_BRAND": [
+      "#D7B5FF"
+    ],
+    "TEXT_POSITIVE": [
+      "#8FD6B5"
+    ],
+    "TEXT_WARNING": [
+      "#E8C887"
+    ],
+    "TEXT_DANGER": [
+      "#F08AAE"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#D0BFE3"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#E9D9FF"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#FFF9FF"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#806C96"
+    ],
+    "ICON_PRIMARY": [
+      "#F1E8FA"
+    ],
+    "ICON_SECONDARY": [
+      "#D0BFE3"
+    ],
+    "ICON_TERTIARY": [
+      "#A58DBD"
+    ],
+    "ICON_MUTED": [
+      "#806C96"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#D0BFE3"
+    ],
+    "CHANNEL_ICON": [
+      "#C9A8F5"
+    ],
+    "CHANNEL_TEXT_AREA_PLACEHOLDER": [
+      "#A58DBD"
+    ],
+    "INPUT_BACKGROUND": [
+      "#342444"
+    ],
+    "INPUT_PLACEHOLDER_TEXT": [
+      "#A58DBD"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#342444"
+    ],
+    "REDESIGN_CHAT_INPUT_PLACEHOLDER_TEXT": [
+      "#A58DBD"
+    ],
+    "REDESIGN_TEXT_INPUT_BG": [
+      "#342444"
+    ],
+    "REDESIGN_TEXT_INPUT_BORDER": [
+      "#C9A8F533"
+    ],
+    "REDESIGN_TEXT_INPUT_BORDER_HOVER": [
+      "#A58DBD"
+    ],
+    "REDESIGN_TEXT_INPUT_BORDER_ACTIVE": [
+      "#C9A8F5"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_BACKGROUND": [
+      "#A986D4"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_PRESSED_BACKGROUND": [
+      "#8966B5"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_TEXT": [
+      "#1A1224"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#49345F"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_PRESSED_BACKGROUND": [
+      "#5A4272"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_TEXT": [
+      "#F1E8FA"
+    ],
+    "BUTTON_SECONDARY_BACKGROUND": [
+      "#49345F"
+    ],
+    "BUTTON_POSITIVE_BACKGROUND": [
+      "#6AAE8B"
+    ],
+    "BUTTON_POSITIVE_BACKGROUND_ACTIVE": [
+      "#508B6D"
+    ],
+    "BUTTON_POSITIVE_TEXT": [
+      "#160F20"
+    ],
+    "BUTTON_DANGER_BACKGROUND": [
+      "#C75D83"
+    ],
+    "BUTTON_DANGER_BACKGROUND_ACTIVE": [
+      "#A9476B"
+    ],
+    "BUTTON_DANGER_TEXT": [
+      "#FFF9FF"
+    ],
+    "BORDER_FAINT": [
+      "#C9A8F51A"
+    ],
+    "BORDER_SUBTLE": [
+      "#C9A8F533"
+    ],
+    "BORDER_STRONG": [
+      "#806C96"
+    ],
+    "BORDER_MUTED": [
+      "#C9A8F533"
+    ],
+    "STATUS_ONLINE": [
+      "#8FD6B5"
+    ],
+    "STATUS_IDLE": [
+      "#E8C887"
+    ],
+    "STATUS_DND": [
+      "#F08AAE"
+    ],
+    "STATUS_OFFLINE": [
+      "#A58DBD"
+    ],
+    "STATUS_STREAMING": [
+      "#C9A8F5"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#806C96"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "#00000000"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#806C96"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "#21172D"
+    ]
+  },
+  "rawColors": {
+    "BLACK": "#1A1224",
+    "WHITE": "#FFF9FF",
+    "PRIMARY_100": "#FFF9FF",
+    "PRIMARY_200": "#F1E8FA",
+    "PRIMARY_300": "#DCCBEF",
+    "PRIMARY_400": "#D0BFE3",
+    "PRIMARY_500": "#A58DBD",
+    "PRIMARY_600": "#806C96",
+    "PRIMARY_700": "#49345F",
+    "PRIMARY_800": "#291D38",
+    "PRIMARY_900": "#1A1224",
+    "BRAND_100": "#E9D9FF",
+    "BRAND_300": "#D7B5FF",
+    "BRAND_500": "#A986D4",
+    "BRAND_700": "#8966B5",
+    "BRAND_900": "#60447F",
+    "BRAND_NEW_100": "#E9D9FF",
+    "BRAND_NEW_300": "#D7B5FF",
+    "BRAND_NEW_500": "#A986D4",
+    "BRAND_NEW_700": "#8966B5",
+    "BRAND_NEW_900": "#60447F",
+    "PURPLE_500": "#A986D4",
+    "GREEN_500": "#6AAE8B",
+    "RED_500": "#C75D83",
+    "YELLOW_500": "#D4B36F",
+    "BLUE_500": "#8AAEDB"
+  },
+  "background": {
+    "url": "https://raw.githubusercontent.com/maxencebdr28-debug/Th-me-endcord/main/fond.jpg",
+    "blur": 0,
+    "alpha": 0.18
+  }
+}
